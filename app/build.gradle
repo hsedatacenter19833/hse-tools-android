@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' }
+android { namespace 'ir.hsedatacenter.toolbox'; compileSdk 35
+ defaultConfig { applicationId 'ir.hsedatacenter.toolbox'; minSdk 23; targetSdk 35; versionCode 14; versionName '1.4.0' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
